@@ -10,7 +10,7 @@ Building intelligent AI applications with LLMs, RAG, Multi-Agent Systems, and Ma
 ## 👩‍💻 About Me
 
 B.Sc. (Hons) Computer Science @ University of Delhi. Passionate about building production-ready AI applications that solve real-world problems.
-Interested in Generative AI, Agentic AI, Retrieval-Augmented Generation (RAG), and Machine Learning.
+Interested in Generative AI, Agentic AI, Retrieval-Augmented Generation (RAG), and Large Language Models.
 Currently learning **LangGraph, LLMOps, Advanced RAG, and AI System Design.**
 
 ---
