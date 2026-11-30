@@ -95,6 +95,8 @@ At Vianaar, I own the full lifecycle (discovery → PRD → build → test → d
 
 ---
 
+---
+
 ## 📫 Let's Connect
 
 Always happy to talk with engineers, founders and teams building practical AI products.
