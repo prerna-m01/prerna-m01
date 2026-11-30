@@ -84,18 +84,6 @@ At Vianaar, I own the full lifecycle (discovery → PRD → build → test → d
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=prerna-m01&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prerna-m01&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
----
-
----
 
 ## 📫 Let's Connect
 
