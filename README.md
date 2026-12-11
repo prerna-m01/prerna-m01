@@ -13,7 +13,7 @@ I turn messy business problems into AI systems that real teams actually use.
 
 ## 👩‍💻 About Me
 
-- 💼 **Associate – Forward Deployed Engineer, Digital & AI Transformation** @Vianaar Homes. Joined as an AI FDE intern and converted to full-time in 3 months
+- 💼 **Associate – Forward Deployed Engineer, Digital & AI Transformation** @Vianaar Homes. Joined as an AI Forward Deployed Engineer intern and converted to full-time in 3 months
 - 🏗️ Building **[Strategix AI](https://github.com/prerna-m01/Strategix-AI)**, an executive decision-intelligence platform powered by multi-agent AI
 - 🎓 B.Sc. (Hons) Computer Science, University of Delhi
 - 🌱 Currently going deeper into **Langchain, LangGraph, LLM evaluation, advanced RAG and AI system design**
