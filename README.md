@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Prerna Mishra </h1>
-<h3 align="center">AI Forward Deployed Engineer • LLMs • AI Agents • RAG • MCP</h3>
+<h1 align="center">Hi, I'm Prerna Mishra</h1>
+<h3 align="center">AI Engineer (Forward Deployed) • LLMs • AI Agents • RAG • MCP</h3>
 
 <p align="center">
-I turn messy business problems into AI systems that real teams actually use.
+I turn messy business problems into AI systems that real teams use every day.
 </p>
 
 <p align="center">
@@ -13,20 +13,21 @@ I turn messy business problems into AI systems that real teams actually use.
 
 ## 👩‍💻 About Me
 
-- 💼 **Associate – Forward Deployed Engineer, Digital & AI Transformation** @Vianaar Homes. Joined as an AI Forward Deployed Engineer intern and converted to full-time in 3 months
-- 🏗️ Building **[Strategix AI](https://github.com/prerna-m01/Strategix-AI)**, an executive decision-intelligence platform powered by multi-agent AI
+- 💼 **Associate – Forward Deployed Engineer (AI)** at Vianaar Homes, Digital & AI Transformation. Joined as an intern in Aug 2026 and converted to full-time.
+- 🏗️ Building **[Strategix AI](https://github.com/prerna-m01/Strategix-AI)**, a multi-agent decision-intelligence platform for business leaders
 - 🎓 B.Sc. (Hons) Computer Science, University of Delhi
-- 🌱 Currently going deeper into **Langchain, LangGraph, LLM evaluation, advanced RAG and AI system design**
+- 🌱 Currently going deeper into **LLM evaluation, advanced RAG and AI system design**
 
 ## 📈 Shipping AI in Production
 
-At Vianaar, I own the full lifecycle (discovery → PRD → build → test → deploy → adoption):
+At Vianaar I own the full lifecycle: discovery → PRD → build → test → deploy → adoption.
 
 - 🚀 Launched an **AI document-processing platform** used by **85+ people across 20+ business units** within 6 weeks
-- 📄 Automated data extraction from unstructured documents with **LLMs + OCR**, keeping human review where judgment matters
-- 🔁 Designed a **5-role approval workflow** tracking 700+ handoffs, with a ~4-day median turnaround
+- 📄 Built **LLM + OCR extraction** for unstructured documents, with human-in-the-loop review where judgment matters
+- 🔁 Digitised a **5-role approval workflow** with a full audit trail: 700+ tracked handoffs at a ~4-day median turnaround
 - 🔌 Connected **Claude to CRM, email, messaging and databases via MCP**, replacing manual follow-ups with 130+ automated alerts
-- ✅ Built validation and duplicate detection against **10,000+ master records**, backed by 50+ automated tests
+- ✅ Built validation and duplicate detection against **10,000+ master records**, covered by 50+ automated tests
+- 📊 Turned delay metrics into automated weekly leadership reports
 
 ---
 
@@ -34,11 +35,11 @@ At Vianaar, I own the full lifecycle (discovery → PRD → build → test → d
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧠 **[Strategix AI](https://github.com/prerna-m01/Strategix-AI)** | Executive decision-intelligence platform: multi-agent analysis, RAG and BI dashboards for business strategy | FastAPI · LangGraph · PostgreSQL · RAG · React |
-| 🔎 **[Multi-Agent Research Assistant](https://github.com/prerna-m01/Multi-Agent-Research-Assistant)** | Automated research, PDF Q&A, report generation, history tracking and monitoring | FastAPI · Gemini · Tavily · RAG |
+| 🧠 **[Strategix AI](https://github.com/prerna-m01/Strategix-AI)** | Claude routes business questions to analytics, forecasting and knowledge agents (LangGraph), then drafts a recommendation. Hybrid RAG (BGE embeddings + TF-IDF), JWT-secured API, 238 tests in CI, one-click Render deploy | FastAPI · LangGraph · Claude · PostgreSQL · React · Docker |
 | 💸 **[Cost-Efficient RAG System](https://github.com/prerna-m01/Cost-Efficient-RAG-System)** | Grounded answers with citations, adaptive retrieval, caching and evaluation metrics | FastAPI · LanceDB · Sentence Transformers · Gemini |
-| 🎤 **[AI Interview Assistant](https://github.com/prerna-m01/AI-Interview-Assistant)** | Ask questions about your resume and get tailored interview prep | RAG · FAISS · Gemini |
-| 📊 **[Student Exam Performance Predictor](https://github.com/prerna-m01/StudentExamPerformancePredictor)** | End-to-end deployed ML app predicting maths scores | Scikit-Learn · Flask |
+| 🔎 **[Multi-Agent Research Assistant](https://github.com/prerna-m01/Multi-Agent-Research-Assistant)** | 4-agent pipeline (Planner, Search, Summarizer, Writer) for research reports, plus PDF Q&A, history and monitoring | FastAPI · Gemini · Tavily · RAG |
+| 🎤 **[AI Interview Assistant](https://github.com/prerna-m01/AI-Interview-Assistant)** | Turns a resume into tailored interview questions and scores answers by semantic similarity | RAG · FAISS · Gemini |
+| 📊 **[Student Exam Performance Predictor](https://github.com/prerna-m01/StudentExamPerformancePredictor)** | End-to-end ML app, from training pipeline to deployed Flask app, that predicts maths scores | Scikit-Learn · Flask |
 
 ---
 
@@ -68,8 +69,8 @@ At Vianaar, I own the full lifecycle (discovery → PRD → build → test → d
 
 **Frontend**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 **ML & Data Science**
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -80,13 +81,13 @@ At Vianaar, I own the full lifecycle (discovery → PRD → build → test → d
 **DevOps & Tools**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+---
 
 ## 📫 Let's Connect
 
-Always happy to talk with engineers, founders and teams building practical AI products.
-
-💼 [LinkedIn](https://linkedin.com/in/prernamishra01)
+Always happy to talk with engineers, founders and teams building practical AI products. The best way to reach me is [LinkedIn](https://linkedin.com/in/prernamishra01).
