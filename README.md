@@ -2,7 +2,7 @@
 <h3 align="center">AI Engineer (Forward Deployed) • LLMs • AI Agents • RAG • MCP</h3>
 
 <p align="center">
-I turn messy business problems into AI systems that real teams use every day.
+I turn messy business problems into AI systems that real team use every day.
 </p>
 
 <p align="center">
