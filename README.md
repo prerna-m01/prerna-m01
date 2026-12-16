@@ -22,7 +22,7 @@ I turn messy business problems into AI systems that real team use every day.
 
 At Vianaar I own the full lifecycle: discovery → PRD → build → test → deploy → adoption.
 
-- 🚀 Launched an **AI document-processing platform** used by **85+ people across 20+ business units** within 6 weeks
+- 🚀 Launched an **AI document-processing platform** used by **80+ people across 20+ business units** within 6 weeks
 - 📄 Built **LLM + OCR extraction** for unstructured documents, with human-in-the-loop review where judgment matters
 - 🔁 Digitised a **5-role approval workflow** with a full audit trail: 700+ tracked handoffs at a ~4-day median turnaround
 - 🔌 Connected **Claude to CRM, email, messaging and databases via MCP**, replacing manual follow-ups with 130+ automated alerts
