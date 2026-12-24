@@ -37,6 +37,11 @@ I own the full lifecycle: discovery → PRD → build → test → deploy → ad
 | 🎤 **[AI Interview Assistant](https://github.com/prerna-m01/AI-Interview-Assistant)** | Turns a resume into tailored interview questions and scores the answers | RAG · FAISS · Gemini |
 | 📊 **[Student Exam Performance Predictor](https://github.com/prerna-m01/StudentExamPerformancePredictor)** | End-to-end ML app that predicts maths scores, from training pipeline to deployed web app | Scikit-Learn · Flask |
 
+<p align="center">
+  <a href="https://github.com/prerna-m01/Strategix-AI"><img src="https://raw.githubusercontent.com/prerna-m01/Strategix-AI/main/docs/screenshots/dashboard.png" alt="Strategix AI dashboard" width="85%"></a>
+  <br><sub><b>Strategix AI</b> dashboard: campaign returns, yearly results, people and clients for a demo company</sub>
+</p>
+
 ## Tech Stack
 
 | Area | Tools |
