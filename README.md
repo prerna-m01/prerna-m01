@@ -4,6 +4,13 @@
 <p align="center">I turn messy business problems into AI systems that real teams use every day.</p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp">
+    <img src="assets/header.webp" width="100%" alt="3D scene of an AI engineer typing at a laptop, with Python agent code on one screen, the Strategix AI agent workflow on another, and floating Python, Claude, RAG and MCP tags">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/prernamishra01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
