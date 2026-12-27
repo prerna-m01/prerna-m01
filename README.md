@@ -4,13 +4,6 @@
 <p align="center">I turn messy business problems into AI systems that real teams use every day.</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Scattered documents tumble into a rotating 3D core orbited by LLMs, AI Agents, RAG and MCP, and come out as orderly, checked cards">
-  </picture>
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/prernamishra01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
